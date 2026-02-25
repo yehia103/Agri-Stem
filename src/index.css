@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-agri-green: #2D5A27;
+  --color-agri-light: #E8F5E9;
+  --color-agri-earth: #8D6E63;
+  --color-agri-accent: #FBC02D;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-stone-50 text-stone-900;
+    direction: rtl;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #2D5A27 0%, #1B3A18 100%);
+}
